@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1780011321 source:d:\documentos\guildedrose\gildedrose.c
+	<string.h>
+	"GildedRose.h"
+	<stdio.h>
+
+1780009362 d:\documentos\guildedrose\gildedrose.h
+
+1780008782 source:d:\documentos\guildedrose\gildedrosetexttests.c
+	<stdio.h>
+	"GildedRose.h"
+
